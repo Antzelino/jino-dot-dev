@@ -13,8 +13,14 @@ version: v0.2.0
 
 My name is Angelino Storm, but almost everyone calls me Jino, so you can too.
 
-I've always had an interest and natural skill in computers and math and I've always liked to deepen my knowledge on anything.
-I studied in university and got a BSc in Computer Science, and have been working in the field since 2019.
+I'm a backend and distributed-systems engineer living in Kalmar, Sweden. I studied Computer Science (BSc, University of Athens) and I've been working in the field since 2019 — currently building and operating production services with Java/Spring Boot, Kafka, Kubernetes, gRPC and SQL. The stack is not really the point though. I started with C/C++ and lower-level work, and I pick up new languages and stacks as the work requires.
+
+The part of the job I like most is when something is slow, flaky or hard to trace and someone has to find out why. Production debugging, performance work, reliability — that's my thing.
+
+Outside of work I build tools for problems I actually have. Some of them are below. I also play League of Legends, train rugby (badly, but improving), and speak English, Greek and Albanian. Swedish is a work in progress.
+
+GitHub: [https://github.com/Antzelino](https://github.com/Antzelino)\
+LinkedIn: [https://www.linkedin.com/in/angelino-storm](https://www.linkedin.com/in/angelino-storm)
 
 # Personal projects
 
@@ -47,7 +53,7 @@ I just need to know the different kinds of plays that exist, and since I have al
 
 This got me thinking, why don't I just create the play in some way, with some kind of rugby UI so I can see everything and understand why this play is the one that's happening in this scenario, and what everyone should do.
 
-The best solution to me seemed to be an app where I can place players and create an "animation" in a way, out of some keyframes, where each keyframe basically puts a player somewhere and the ball somewhere, nothing else is really needed. I can create the whole play in there, see the ball being passsed, see where each player goes and why play A or play B helps with scoring a try.
+The best solution to me seemed to be an app where I can place players and create an "animation" in a way, out of some keyframes, where each keyframe basically puts a player somewhere and the ball somewhere, nothing else is really needed. I can create the whole play in there, see the ball being passed, see where each player goes and why play A or play B helps with scoring a try.
 
 Eventually I want to be able to save different plays and name them, but what I have now is decent quality, without breaking easily, and I like how it's going (maybe by the time someone's reading this I've already updated the app to be better, who knows).
 
@@ -56,6 +62,16 @@ You may have noticed I've been using only Netlify to deploy them, it just seems 
 [https://antzelino.github.io/rugby-play-builder](https://antzelino.github.io/rugby-play-builder)
 
 Edit: Well, I changed it to GitHub Pages and I likely will change all the other ones too, hehe. Netlify has a limit of deploys/changes per month, and so I hit my limit and all my projects were down for a while. Not fun.
+<hr>
+
+## The recorder
+
+I play a lot of League of Legends, and I wanted to record my games so I could clip the good moments (and review the bad ones). The existing options were either heavy, always running in the background eating performance, or recording way more than I needed.
+
+So I built my own. lolrec is a straightforward recorder for League games: it captures with NVENC, so the GPU's hardware encoder does the work and my FPS barely notices, and it makes clipping and sharing easy. It runs on the same PC as the game, my media server and everything else, so keeping the overhead low was the whole point.
+
+It's here: [https://github.com/Antzelino/lolrec](https://github.com/Antzelino/lolrec)
+
 <hr>
 
 # Credits
