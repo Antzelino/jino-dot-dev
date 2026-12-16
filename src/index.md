@@ -13,9 +13,9 @@ version: v0.2.0
 
 My name is Angelino Storm, but almost everyone calls me Jino, so you can too.
 
-I'm a backend and distributed-systems engineer living in Kalmar, Sweden. I studied Computer Science (BSc, University of Athens) and I've been working in the field since 2019 — currently building and operating production services with Java/Spring Boot, Kafka, Kubernetes, gRPC and SQL. The stack is not really the point though. I started with C/C++ and lower-level work, and I pick up new languages and stacks as the work requires.
+I'm a backend and distributed-systems engineer living in Kalmar, Sweden. I studied Computer Science (BSc, University of Athens) and I've been working in the field since 2019, currently building and operating production services with Java/Spring Boot, Kafka, Kubernetes, gRPC and SQL. The stack is not really the point though. I started with C/C++ and lower-level work, and I pick up new languages and stacks as the work requires.
 
-The part of the job I like most is when something is slow, flaky or hard to trace and someone has to find out why. Production debugging, performance work, reliability — that's my thing.
+The part of the job I like most is when something is slow, flaky or hard to trace and someone has to find out why. Production debugging, performance work, reliability. That's my thing.
 
 Outside of work I build tools for problems I actually have. Some of them are below. I also play League of Legends, train rugby (badly, but improving), and speak English, Greek and Albanian. Swedish is a work in progress.
 
