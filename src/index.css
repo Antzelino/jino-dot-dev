@@ -15,7 +15,7 @@
 
   --font-weight-normal: 500;
   --font-weight-medium: 600;
-  --font-weight-bold: 800;
+  --font-weight-bold: 700;
 
   font-family: var(--font-family);
   font-optical-sizing: auto;
@@ -125,7 +125,13 @@ strong {
   font-weight: var(--font-weight-bold);
 }
 em {
-  font-style: italic;
+  font-style: normal;
+  text-decoration: underline;
+  text-decoration-thickness: var(--border-thickness);
+  text-underline-offset: calc(var(--border-thickness) * 1.5);
+}
+cite {
+  font-style: normal;
 }
 
 sub {
@@ -195,7 +201,7 @@ img, video {
   overflow: hidden;
 }
 img {
-  font-style: italic;
+  font-style: normal;
   color: var(--text-color-alt);
 }
 
@@ -252,7 +258,7 @@ figure {
 
 figcaption {
   display: block;
-  font-style: italic;
+  font-style: normal;
   margin-top: var(--line-height);
 }
 
