@@ -68,9 +68,9 @@ Edit: Well, I changed it to GitHub Pages and I likely will change all the other 
 
 I play a lot of League of Legends, and I wanted to record my games so I could clip the good moments (and review the bad ones). The existing options were either heavy, always running in the background eating performance, or recording way more than I needed.
 
-So I built my own. lolrec is a straightforward recorder for League games: it captures with NVENC, so the GPU's hardware encoder does the work and my FPS barely notices, and it makes clipping and sharing easy. It runs on the same PC as the game, my media server and everything else, so keeping the overhead low was the whole point.
+So I built my own. Voidrec is a straightforward recorder for League games: it captures with NVENC, so the GPU's hardware encoder does the work and my FPS barely notices, and it makes clipping and sharing easy. It runs on the same PC as the game, my media server and everything else, so keeping the overhead low was the whole point.
 
-It's here: [https://github.com/Antzelino/lolrec](https://github.com/Antzelino/lolrec)
+It's here: [https://github.com/Antzelino/voidrec](https://github.com/Antzelino/voidrec)
 
 <hr>
 

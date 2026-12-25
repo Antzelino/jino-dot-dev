@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <th>Updated</th>
-    <td class="width-min"><time style="white-space: pre;">2026-01-06</time></td>
+    <td class="width-min"><time style="white-space: pre;">2026-12-25</time></td>
   </tr>
   <tr>
     <th class="width-min">Author</th>
@@ -41,13 +41,18 @@
 <li><a href="#premise-the-first-idea">Premise &amp; the first idea</a></li>
 <li><a href="#the-second-idea">The second idea</a></li>
 <li><a href="#the-genuinely-useful-idea">The genuinely useful idea</a></li>
+<li><a href="#the-recorder">The recorder</a></li>
 </ul></li>
 <li><a href="#credits">Credits</a></li>
 </ul>
 </nav>
 <h1 id="introduction">Introduction</h1>
 <p>My name is Angelino Storm, but almost everyone calls me Jino, so you can too.</p>
-<p>I’ve always had an interest and natural skill in computers and math and I’ve always liked to deepen my knowledge on anything. I studied in university and got a BSc in Computer Science, and have been working in the field since 2019.</p>
+<p>I’m a backend and distributed-systems engineer living in Kalmar, Sweden. I studied Computer Science (BSc, University of Athens) and I’ve been working in the field since 2019, currently building and operating production services with Java/Spring Boot, Kafka, Kubernetes, gRPC and SQL. The stack is not really the point though. I started with C/C++ and lower-level work, and I pick up new languages and stacks as the work requires.</p>
+<p>The part of the job I like most is when something is slow, flaky or hard to trace and someone has to find out why. Production debugging, performance work, reliability. That’s my thing.</p>
+<p>Outside of work I build tools for problems I actually have. Some of them are below. I also play League of Legends, train rugby (badly, but improving), and speak English, Greek and Albanian. Swedish is a work in progress.</p>
+<p>GitHub: <a href="https://github.com/Antzelino">https://github.com/Antzelino</a><br />
+LinkedIn: <a href="https://www.linkedin.com/in/angelino-storm">https://www.linkedin.com/in/angelino-storm</a></p>
 <h1 id="personal-projects">Personal projects</h1>
 <h2 id="premise-the-first-idea">Premise &amp; the first idea</h2>
 <p>So, recently I had been playing more and more with LLMs and coding together with some kind of AI agent and I figured it was very easy to start something with them. I had some small ideas here and there so I thought “How could I make this accessible for the world to use, perhaps without any cost at all even? Maybe there’s services that offer something basic for free?”.</p>
@@ -67,11 +72,16 @@
 <p>I’ve been going for rugby training twice a week with my buddy Keegan, and the coaches are good, but I’m not fast and I’ve never known anything about rugby before joining the boys here. So, they would mention different kinds of plays, and why we want this or that to happen and I’d always feel lost, and I’ve no idea what I’m doing, and I’m in a situation and I don’t know what I should do now so I’d make panic choices which were bad or no choice which is maybe even worse.</p>
 <p>I just need to know the different kinds of plays that exist, and since I have always been extremely bad with my memory I would hear a specific name of a play we want to do and I’d try to get them to explain it to me again, but of course the training needs to keep going, so I’d get some sentences or words, and then we have to move, and then we find a few seconds again, and so I’d still be stuck and get nowhere (unless I take some time out of practice I guess, and ask someone to take their time to help me out etc).</p>
 <p>This got me thinking, why don’t I just create the play in some way, with some kind of rugby UI so I can see everything and understand why this play is the one that’s happening in this scenario, and what everyone should do.</p>
-<p>The best solution to me seemed to be an app where I can place players and create an “animation” in a way, out of some keyframes, where each keyframe basically puts a player somewhere and the ball somewhere, nothing else is really needed. I can create the whole play in there, see the ball being passsed, see where each player goes and why play A or play B helps with scoring a try.</p>
+<p>The best solution to me seemed to be an app where I can place players and create an “animation” in a way, out of some keyframes, where each keyframe basically puts a player somewhere and the ball somewhere, nothing else is really needed. I can create the whole play in there, see the ball being passed, see where each player goes and why play A or play B helps with scoring a try.</p>
 <p>Eventually I want to be able to save different plays and name them, but what I have now is decent quality, without breaking easily, and I like how it’s going (maybe by the time someone’s reading this I’ve already updated the app to be better, who knows).</p>
 <p>You may have noticed I’ve been using only Netlify to deploy them, it just seems so convenient! I only drag and drop a folder with a single `index.html` file or something and there it is, a website available for the whole internet (and it works well for mobile too!):</p>
 <p><a href="https://antzelino.github.io/rugby-play-builder">https://antzelino.github.io/rugby-play-builder</a></p>
 Edit: Well, I changed it to GitHub Pages and I likely will change all the other ones too, hehe. Netlify has a limit of deploys/changes per month, and so I hit my limit and all my projects were down for a while. Not fun.
+<hr>
+<h2 id="the-recorder">The recorder</h2>
+<p>I play a lot of League of Legends, and I wanted to record my games so I could clip the good moments (and review the bad ones). The existing options were either heavy, always running in the background eating performance, or recording way more than I needed.</p>
+<p>So I built my own. Voidrec is a straightforward recorder for League games: it captures with NVENC, so the GPU’s hardware encoder does the work and my FPS barely notices, and it makes clipping and sharing easy. It runs on the same PC as the game, my media server and everything else, so keeping the overhead low was the whole point.</p>
+<p>It’s here: <a href="https://github.com/Antzelino/voidrec">https://github.com/Antzelino/voidrec</a></p>
 <hr>
 <h1 id="credits">Credits</h1>
 <p>I found this kind of format for setting up a website on X (a.k.a. Twitter) and I decided to try it out.</p>
