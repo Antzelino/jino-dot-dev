@@ -44,7 +44,7 @@ So, I thought, why don't I just use an LLM to build a good search for me for Lea
 
 And so this was made:
 
-[https://jino-lol-item-better-search.netlify.app](https://jino-lol-item-better-search.netlify.app)
+[https://antzelino.github.io/jino-lol-item-better-search](https://antzelino.github.io/jino-lol-item-better-search)
 <hr>
 ## The genuinely useful idea
 I've been going for rugby training twice a week with my buddy Keegan, and the coaches are good, but I'm not fast and I've never known anything about rugby before joining the boys here. So, they would mention different kinds of plays, and why we want this or that to happen and I'd always feel lost, and I've no idea what I'm doing, and I'm in a situation and I don't know what I should do now so I'd make panic choices which were bad or no choice which is maybe even worse.
@@ -57,11 +57,11 @@ The best solution to me seemed to be an app where I can place players and create
 
 Eventually I want to be able to save different plays and name them, but what I have now is decent quality, without breaking easily, and I like how it's going (maybe by the time someone's reading this I've already updated the app to be better, who knows).
 
-You may have noticed I've been using only Netlify to deploy them, it just seems so convenient! I only drag and drop a folder with a single \`index.html\` file or something and there it is, a website available for the whole internet (and it works well for mobile too!):
+You may have noticed I was at first using only Netlify to deploy them, it just seemed so convenient! I only had to drag and drop a folder with a single \`index.html\` file or something and there it was, a website available for the whole internet (and it worked well for mobile too!):
 
 [https://antzelino.github.io/rugby-play-builder](https://antzelino.github.io/rugby-play-builder)
 
-Edit: Well, I changed it to GitHub Pages and I likely will change all the other ones too, hehe. Netlify has a limit of deploys/changes per month, and so I hit my limit and all my projects were down for a while. Not fun.
+Edit: Well, I changed this one and the item search to GitHub Pages and I likely will change the click counter too. Netlify has a limit of deploys/changes per month, and so I hit my limit and all my projects were down for a while. Not fun.
 <hr>
 
 ## The recorder
